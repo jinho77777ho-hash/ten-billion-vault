@@ -1,0 +1,21 @@
+{
+  "name": "Ten Billion Vault",
+  "short_name": "10B Vault",
+  "description": "Daily routine and SEO keyword vault",
+  "start_url": "/dashboard",
+  "display": "standalone",
+  "theme_color": "#101820",
+  "background_color": "#f7f4ee",
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
